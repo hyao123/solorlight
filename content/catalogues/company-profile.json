@@ -1,0 +1,132 @@
+[
+  {
+    "id": "conch",
+    "name": {
+      "en": "Conch-arm solar street light",
+      "ru": "Солнечный фонарь с дуговым кронштейном"
+    },
+    "spec": {
+      "en": "6 m pole · 60 W LED · 80 W panel",
+      "ru": "Опора 6 м · LED 60 Вт · панель 80 Вт"
+    },
+    "image": "/images/jz/jz-hl0001.webp",
+    "slug": "jz-hl0001"
+  },
+  {
+    "id": "a-arm",
+    "name": {
+      "en": "A-arm solar street light",
+      "ru": "Солнечный фонарь с А-образным кронштейном"
+    },
+    "spec": {
+      "en": "6 m pole · 60 W LED · 80 W panel",
+      "ru": "Опора 6 м · LED 60 Вт · панель 80 Вт"
+    },
+    "image": "/images/jz/jz-az0001.webp",
+    "slug": "jz-az0001"
+  },
+  {
+    "id": "fretwork",
+    "name": {
+      "en": "Fretwork-pole solar street light",
+      "ru": "Солнечный фонарь с декоративной опорой"
+    },
+    "spec": {
+      "en": "6–8 m pole · 60 W LED · 50–100 W panel",
+      "ru": "Опора 6–8 м · LED 60 Вт · панель 50–100 Вт"
+    },
+    "image": "/images/jz/jz-hw0001.webp",
+    "slug": "jz-hw0001"
+  },
+  {
+    "id": "clamp",
+    "name": {
+      "en": "Clamp-mount solar street light",
+      "ru": "Солнечный фонарь с хомутовым креплением"
+    },
+    "spec": {
+      "en": "Existing pole or wall · 60 W LED · 60 W panel",
+      "ru": "Монтаж на опору или стену · LED 60 Вт · панель 60 Вт"
+    },
+    "image": "/images/jz/jz-bg0001.webp",
+    "slug": "jz-bg0001"
+  },
+  {
+    "id": "wall",
+    "name": {
+      "en": "Wall-mounted solar street light",
+      "ru": "Настенный солнечный фонарь"
+    },
+    "spec": {
+      "en": "Wall mounting · 60 W LED · 80 W panel",
+      "ru": "Настенный монтаж · LED 60 Вт · панель 80 Вт"
+    },
+    "image": "/images/jz/jz-xq0001.webp",
+    "slug": "jz-xq0001"
+  },
+  {
+    "id": "openwork",
+    "name": {
+      "en": "Chinese openwork-column solar garden light",
+      "ru": "Садовый солнечный фонарь с ажурной колонной"
+    },
+    "spec": {
+      "en": "3–4 m · 15–30 W LED · top-mounted panel",
+      "ru": "3–4 м · LED 15–30 Вт · верхняя солнечная панель"
+    },
+    "image": "/images/company-profile/model-11.webp",
+    "slug": null
+  },
+  {
+    "id": "double",
+    "name": {
+      "en": "Double-head solar landscape light",
+      "ru": "Двухрожковый солнечный ландшафтный фонарь"
+    },
+    "spec": {
+      "en": "3–4 m · 20 W × 2 · 30–50 W panel",
+      "ru": "3–4 м · 20 Вт × 2 · панель 30–50 Вт"
+    },
+    "image": "/images/company-profile/model-12.webp",
+    "slug": null
+  },
+  {
+    "id": "z-bend",
+    "name": {
+      "en": "Z-bend solar garden light",
+      "ru": "Садовый солнечный фонарь Z-образной формы"
+    },
+    "spec": {
+      "en": "3–4 m · 20–40 W LED · 30–50 W panel",
+      "ru": "3–4 м · LED 20–40 Вт · панель 30–50 Вт"
+    },
+    "image": "/images/company-profile/model-13.webp",
+    "slug": null
+  },
+  {
+    "id": "retro",
+    "name": {
+      "en": "Retro square-head solar garden light",
+      "ru": "Садовый солнечный фонарь с ретро-плафоном"
+    },
+    "spec": {
+      "en": "3–4 m · 15–30 W LED · integrated panel",
+      "ru": "3–4 м · LED 15–30 Вт · встроенная панель"
+    },
+    "image": "/images/company-profile/model-14.webp",
+    "slug": null
+  },
+  {
+    "id": "high-mast",
+    "name": {
+      "en": "High-mast plaza light",
+      "ru": "Высокомачтовый фонарь для площадей"
+    },
+    "spec": {
+      "en": "15–30 m · 6–16 lights · mains power",
+      "ru": "15–30 м · 6–16 светильников · питание от сети"
+    },
+    "image": "/images/company-profile/model-15.webp",
+    "slug": null
+  }
+]

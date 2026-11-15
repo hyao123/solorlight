@@ -5,6 +5,7 @@ import { getProducts, getSiteSettings, getProjectCases } from '@/lib/queries'
 import { ProductGrid } from '@/components/ProductGrid'
 import { CaseGallery } from '@/components/CaseGallery'
 import type { Metadata } from 'next'
+import { CompanyProfileEntry } from '@/components/CompanyProfileRange'
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: 'en' | 'ru' }> }): Promise<Metadata> {
   const { locale } = await params
@@ -87,6 +88,8 @@ export default async function HomePage({ params }: { params: Promise<{ locale: '
           </div>
         </div>
       </section>
+
+      <CompanyProfileEntry locale={locale} />
 
       {/* Stats bar */}
       <section className="bg-yellow-400">

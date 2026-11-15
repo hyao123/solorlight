@@ -6,10 +6,11 @@ import type { Metadata } from 'next'
 import { Suspense } from 'react'
 import { ProductGrid } from '@/components/ProductGrid'
 import { JzCatalogueEntry } from '@/components/JzCatalogue'
+import { CompanyProfileRange } from '@/components/CompanyProfileRange'
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: 'en' | 'ru' }> }): Promise<Metadata> {
   const { locale } = await params
-  const title = locale === 'en' ? 'Solar Street Lights' : 'Солнечные уличные фонари'
+  const title = locale === 'en' ? 'Featured Lighting & More Products' : 'Освещение и другие товары'
   const description = locale === 'en'
     ? 'Browse our complete range of solar street lights. High-efficiency panels, long-life LiFePO4 batteries, and professional-grade construction.'
     : 'Просмотрите наш полный ассортимент солнечных уличных фонарей. Высокоэффективные панели, долговечные батареи LiFePO4 и конструкция профессионального уровня.'
@@ -52,10 +53,11 @@ export default async function ProductsPage({
         ]}
       />
       <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6">
-        <div className="mb-8">
-          <h1 className="text-3xl font-bold text-slate-50">
-            {locale === 'en' ? 'Solar Street Lights' : 'Солнечные уличные фонари'}
-          </h1>
+        <CompanyProfileRange locale={locale} />
+        <div id="more-products" className="mb-8 scroll-mt-24 border-t border-slate-800 pt-12">
+          <h2 className="text-3xl font-bold text-slate-50">
+            {locale === 'en' ? 'More products' : 'Другие товары'}
+          </h2>
           <p className="mt-2 max-w-3xl text-sm leading-relaxed text-slate-400">
             {subtitle}
           </p>
