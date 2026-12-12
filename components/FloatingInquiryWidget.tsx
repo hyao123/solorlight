@@ -1,5 +1,6 @@
 'use client'
 
+import contactDefaults from '@/content/settings.json'
 import { useState } from 'react'
 import dynamic from 'next/dynamic'
 import { useTranslations } from 'next-intl'
@@ -14,7 +15,7 @@ interface FloatingInquiryWidgetProps {
 
 export function FloatingInquiryWidget({
   whatsappNumber,
-  email = '15866126888@163.com',
+  email = contactDefaults.email,
   locale,
 }: FloatingInquiryWidgetProps) {
   const t = useTranslations('floatingWidget')

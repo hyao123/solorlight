@@ -1,5 +1,6 @@
 'use client'
 
+import contactDefaults from '@/content/settings.json'
 import { useState } from 'react'
 import Link from 'next/link'
 
@@ -11,7 +12,7 @@ interface RegionalAdaptationMatrixProps {
 export function RegionalAdaptationMatrix({ locale, whatsappNumber }: RegionalAdaptationMatrixProps) {
   const isRu = locale === 'ru'
   const [activeTab, setActiveTab] = useState<'centralAsia' | 'middleEast' | 'remoteVillage'>('centralAsia')
-  const cleanPhone = whatsappNumber?.replace(/\D/g, '') || '8615866126888'
+  const cleanPhone = whatsappNumber?.replace(/\D/g, '') || contactDefaults.whatsappNumber.replace(/\D/g, '')
   const data = {
     centralAsia: {
       badge: 'Kazakhstan · Uzbekistan · Kyrgyzstan',

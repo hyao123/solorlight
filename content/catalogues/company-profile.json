@@ -5,12 +5,52 @@
       "en": "Conch-arm solar street light",
       "ru": "Солнечный фонарь с дуговым кронштейном"
     },
-    "spec": {
-      "en": "6 m pole · 60 W LED · 80 W panel",
-      "ru": "Опора 6 м · LED 60 Вт · панель 80 Вт"
+    "image": "/images/company-profile/model-6.webp",
+    "slug": "conch-arm",
+    "category": "street",
+    "description": {
+      "en": "A curved conch arm on a 6 m pole with a 60 W LED for roads, parks and gardens.",
+      "ru": "Дуговой кронштейн на опоре 6 м с LED-светильником 60 Вт для дорог, парков и садов."
     },
-    "image": "/images/jz/jz-hl0001.webp",
-    "slug": "jz-hl0001"
+    "applications": {
+      "en": "Rural roads, park roads, villa gardens and rural development projects.",
+      "ru": "Сельские и парковые дороги, сады вилл и проекты благоустройства сёл."
+    },
+    "specs": {
+      "height": {
+        "en": "6 m (5–8 m custom)",
+        "ru": "6 м (5–8 м под заказ)"
+      },
+      "power": {
+        "en": "60 W (20–60 W custom)",
+        "ru": "60 Вт (20–60 Вт под заказ)"
+      },
+      "runtime": {
+        "en": "8–10 h nightly",
+        "ru": "8–10 ч за ночь"
+      },
+      "autonomy": {
+        "en": "5–7 rainy days",
+        "ru": "5–7 пасмурных дней"
+      },
+      "protection": "IP65",
+      "cct": "6500 K",
+      "cctOptions": "3000–6500 K",
+      "solarPanel": {
+        "en": "Monocrystalline · 6 V · 80 W",
+        "ru": "Монокристаллическая · 6 В · 80 Вт"
+      },
+      "panelEfficiency": "19–21%",
+      "battery": {
+        "en": "LiFePO4 · 3.2 V · 60 Ah",
+        "ru": "LiFePO4 · 3,2 В · 60 А·ч"
+      },
+      "batteryCycles": {
+        "en": "≥2,000 cycles",
+        "ru": "≥2 000 циклов"
+      }
+    },
+    "page": 6
   },
   {
     "id": "a-arm",
@@ -18,12 +58,52 @@
       "en": "A-arm solar street light",
       "ru": "Солнечный фонарь с А-образным кронштейном"
     },
-    "spec": {
-      "en": "6 m pole · 60 W LED · 80 W panel",
-      "ru": "Опора 6 м · LED 60 Вт · панель 80 Вт"
+    "image": "/images/company-profile/model-7.webp",
+    "slug": "a-arm",
+    "category": "street",
+    "description": {
+      "en": "An angled A-arm designed for straightforward installation on rural and factory roads.",
+      "ru": "А-образный кронштейн для удобного монтажа на сельских дорогах и территориях предприятий."
     },
-    "image": "/images/jz/jz-az0001.webp",
-    "slug": "jz-az0001"
+    "applications": {
+      "en": "Rural, factory and park roads, and rural development projects.",
+      "ru": "Сельские, заводские и парковые дороги, проекты благоустройства сёл."
+    },
+    "specs": {
+      "height": {
+        "en": "6 m (5–8 m custom)",
+        "ru": "6 м (5–8 м под заказ)"
+      },
+      "power": {
+        "en": "60 W (20–60 W custom)",
+        "ru": "60 Вт (20–60 Вт под заказ)"
+      },
+      "runtime": {
+        "en": "8–10 h nightly",
+        "ru": "8–10 ч за ночь"
+      },
+      "autonomy": {
+        "en": "5–7 rainy days",
+        "ru": "5–7 пасмурных дней"
+      },
+      "protection": "IP65",
+      "cct": "6500 K",
+      "cctOptions": "3000–6500 K",
+      "solarPanel": {
+        "en": "Monocrystalline · 6 V · 80 W",
+        "ru": "Монокристаллическая · 6 В · 80 Вт"
+      },
+      "panelEfficiency": "19–21%",
+      "battery": {
+        "en": "LiFePO4 · 3.2 V · 60 Ah",
+        "ru": "LiFePO4 · 3,2 В · 60 А·ч"
+      },
+      "batteryCycles": {
+        "en": "≥2,000 cycles",
+        "ru": "≥2 000 циклов"
+      }
+    },
+    "page": 7
   },
   {
     "id": "fretwork",
@@ -31,12 +111,49 @@
       "en": "Fretwork-pole solar street light",
       "ru": "Солнечный фонарь с декоративной опорой"
     },
-    "spec": {
-      "en": "6–8 m pole · 60 W LED · 50–100 W panel",
-      "ru": "Опора 6–8 м · LED 60 Вт · панель 50–100 Вт"
+    "image": "/images/company-profile/model-8.webp",
+    "slug": "fretwork-pole",
+    "category": "street",
+    "description": {
+      "en": "A tapered square pole with an ornamental fretwork section, offered in three heights.",
+      "ru": "Декоративная квадратная опора переменного сечения с орнаментом, доступная в трёх вариантах высоты."
     },
-    "image": "/images/jz/jz-hw0001.webp",
-    "slug": "jz-hw0001"
+    "applications": {
+      "en": "Rural, factory and residential roads and roads in scenic areas.",
+      "ru": "Сельские и заводские дороги, жилые районы и туристические зоны."
+    },
+    "specs": {
+      "height": {
+        "en": "6 / 7 / 8 m",
+        "ru": "6 / 7 / 8 м"
+      },
+      "construction": {
+        "en": "Tapered square pole with decorative fretwork",
+        "ru": "Квадратная опора переменного сечения с декоративным орнаментом"
+      },
+      "power": {
+        "en": "60 W (20–60 W custom)",
+        "ru": "60 Вт (20–60 Вт под заказ)"
+      },
+      "runtime": {
+        "en": "8–10 h nightly",
+        "ru": "8–10 ч за ночь"
+      },
+      "autonomy": {
+        "en": "5–7 rainy days",
+        "ru": "5–7 пасмурных дней"
+      },
+      "protection": "IP65",
+      "solarPanel": {
+        "en": "Monocrystalline · 6 V · 50–100 W",
+        "ru": "Монокристаллическая · 6 В · 50–100 Вт"
+      },
+      "battery": {
+        "en": "LiFePO4 · 3.2 V · 50–80 Ah",
+        "ru": "LiFePO4 · 3,2 В · 50–80 А·ч"
+      }
+    },
+    "page": 8
   },
   {
     "id": "clamp",
@@ -44,12 +161,47 @@
       "en": "Clamp-mount solar street light",
       "ru": "Солнечный фонарь с хомутовым креплением"
     },
-    "spec": {
-      "en": "Existing pole or wall · 60 W LED · 60 W panel",
-      "ru": "Монтаж на опору или стену · LED 60 Вт · панель 60 Вт"
+    "image": "/images/company-profile/model-9.webp",
+    "slug": "clamp-mount",
+    "category": "street",
+    "description": {
+      "en": "Fits an existing concrete pole or wall for street-light retrofits.",
+      "ru": "Крепится на существующую бетонную опору или стену при модернизации освещения."
     },
-    "image": "/images/jz/jz-bg0001.webp",
-    "slug": "jz-bg0001"
+    "applications": {
+      "en": "Street-light retrofits, rural and residential roads, factories and alleys.",
+      "ru": "Модернизация уличного освещения, сельские дороги, жилые районы, предприятия и переулки."
+    },
+    "specs": {
+      "mount": {
+        "en": "Clamp on an existing pole or wall",
+        "ru": "Хомут на существующей опоре или стене"
+      },
+      "power": {
+        "en": "60 W (20–60 W custom)",
+        "ru": "60 Вт (20–60 Вт под заказ)"
+      },
+      "runtime": {
+        "en": "8–10 h nightly",
+        "ru": "8–10 ч за ночь"
+      },
+      "autonomy": {
+        "en": "5–7 rainy days",
+        "ru": "5–7 пасмурных дней"
+      },
+      "protection": "IP65",
+      "cct": "6500 K",
+      "cctOptions": "3000–6500 K",
+      "solarPanel": {
+        "en": "Monocrystalline · 6 V · 60 W · 600 × 670 mm",
+        "ru": "Монокристаллическая · 6 В · 60 Вт · 600 × 670 мм"
+      },
+      "battery": {
+        "en": "LiFePO4 · 3.2 V · 60 Ah",
+        "ru": "LiFePO4 · 3,2 В · 60 А·ч"
+      }
+    },
+    "page": 9
   },
   {
     "id": "wall",
@@ -57,12 +209,47 @@
       "en": "Wall-mounted solar street light",
       "ru": "Настенный солнечный фонарь"
     },
-    "spec": {
-      "en": "Wall mounting · 60 W LED · 80 W panel",
-      "ru": "Настенный монтаж · LED 60 Вт · панель 80 Вт"
+    "image": "/images/company-profile/model-10.webp",
+    "slug": "wall-mount",
+    "category": "street",
+    "description": {
+      "en": "A curved wall arm secured with expansion bolts. The wall mounting needs no separate foundation.",
+      "ru": "Изогнутый настенный кронштейн крепится распорными анкерами. Отдельный фундамент не требуется."
     },
-    "image": "/images/jz/jz-xq0001.webp",
-    "slug": "jz-xq0001"
+    "applications": {
+      "en": "Factory and residential walls, alleys, villa gardens and car parks.",
+      "ru": "Стены предприятий и жилых территорий, переулки, сады вилл и парковки."
+    },
+    "specs": {
+      "mount": {
+        "en": "Curved wall arm with expansion bolts",
+        "ru": "Настенный кронштейн с распорными анкерами"
+      },
+      "power": {
+        "en": "60 W (20–60 W custom)",
+        "ru": "60 Вт (20–60 Вт под заказ)"
+      },
+      "runtime": {
+        "en": "8–10 h nightly",
+        "ru": "8–10 ч за ночь"
+      },
+      "autonomy": {
+        "en": "5–7 rainy days",
+        "ru": "5–7 пасмурных дней"
+      },
+      "protection": "IP65",
+      "cct": "6500 K",
+      "cctOptions": "3000–6500 K",
+      "solarPanel": {
+        "en": "Monocrystalline · 6 V · 80 W · 800 × 670 mm",
+        "ru": "Монокристаллическая · 6 В · 80 Вт · 800 × 670 мм"
+      },
+      "battery": {
+        "en": "LiFePO4 · 3.2 V · 60 Ah",
+        "ru": "LiFePO4 · 3,2 В · 60 А·ч"
+      }
+    },
+    "page": 10
   },
   {
     "id": "openwork",
@@ -70,12 +257,46 @@
       "en": "Chinese openwork-column solar garden light",
       "ru": "Садовый солнечный фонарь с ажурной колонной"
     },
-    "spec": {
-      "en": "3–4 m · 15–30 W LED · top-mounted panel",
-      "ru": "3–4 м · LED 15–30 Вт · верхняя солнечная панель"
-    },
     "image": "/images/company-profile/model-11.webp",
-    "slug": null
+    "slug": "openwork-column",
+    "category": "garden",
+    "description": {
+      "en": "A square column with a Chinese-style openwork shade that casts soft light.",
+      "ru": "Квадратная колонна с ажурным плафоном в китайском стиле для мягкой подсветки."
+    },
+    "applications": {
+      "en": "Residential gardens, parks, scenic areas, schools and plaza paths.",
+      "ru": "Жилые дворы, парки, туристические зоны, школы и дорожки на площадях."
+    },
+    "specs": {
+      "height": {
+        "en": "3 / 3.5 / 4 m",
+        "ru": "3 / 3,5 / 4 м"
+      },
+      "power": {
+        "en": "15 / 20 / 30 W",
+        "ru": "15 / 20 / 30 Вт"
+      },
+      "cct": "6500 K",
+      "runtime": {
+        "en": "8–10 h nightly",
+        "ru": "8–10 ч за ночь"
+      },
+      "autonomy": {
+        "en": "2–3 rainy days",
+        "ru": "2–3 пасмурных дня"
+      },
+      "protection": "IP65",
+      "solarPanel": {
+        "en": "Monocrystalline · 6 V · 25 / 30 W, top-mounted",
+        "ru": "Монокристаллическая · 6 В · 25 / 30 Вт, верхний монтаж"
+      },
+      "battery": {
+        "en": "LiFePO4 · 3.2 V · 15 / 20 Ah",
+        "ru": "LiFePO4 · 3,2 В · 15 / 20 А·ч"
+      }
+    },
+    "page": 11
   },
   {
     "id": "double",
@@ -83,12 +304,46 @@
       "en": "Double-head solar landscape light",
       "ru": "Двухрожковый солнечный ландшафтный фонарь"
     },
-    "spec": {
-      "en": "3–4 m · 20 W × 2 · 30–50 W panel",
-      "ru": "3–4 м · 20 Вт × 2 · панель 30–50 Вт"
-    },
     "image": "/images/company-profile/model-12.webp",
-    "slug": null
+    "slug": "double-head",
+    "category": "garden",
+    "description": {
+      "en": "Two symmetrical LED heads on a garden-height pole for paths and entrances.",
+      "ru": "Два симметричных LED-светильника на садовой опоре для дорожек и входных зон."
+    },
+    "applications": {
+      "en": "Parks, residential paths, scenic areas, plazas and villa districts.",
+      "ru": "Парки, дорожки жилых районов, туристические зоны, площади и территории вилл."
+    },
+    "specs": {
+      "height": {
+        "en": "3 / 3.5 / 4 m",
+        "ru": "3 / 3,5 / 4 м"
+      },
+      "power": {
+        "en": "20 W × 2",
+        "ru": "20 Вт × 2"
+      },
+      "cct": "6500 K",
+      "runtime": {
+        "en": "8–12 h nightly",
+        "ru": "8–12 ч за ночь"
+      },
+      "autonomy": {
+        "en": "2–3 rainy days",
+        "ru": "2–3 пасмурных дня"
+      },
+      "protection": "IP65",
+      "solarPanel": {
+        "en": "Monocrystalline · 6 V · 30–50 W",
+        "ru": "Монокристаллическая · 6 В · 30–50 Вт"
+      },
+      "battery": {
+        "en": "LiFePO4 · 3.2 V · 20–30 Ah",
+        "ru": "LiFePO4 · 3,2 В · 20–30 А·ч"
+      }
+    },
+    "page": 12
   },
   {
     "id": "z-bend",
@@ -96,12 +351,46 @@
       "en": "Z-bend solar garden light",
       "ru": "Садовый солнечный фонарь Z-образной формы"
     },
-    "spec": {
-      "en": "3–4 m · 20–40 W LED · 30–50 W panel",
-      "ru": "3–4 м · LED 20–40 Вт · панель 30–50 Вт"
-    },
     "image": "/images/company-profile/model-13.webp",
-    "slug": null
+    "slug": "z-bend",
+    "category": "garden",
+    "description": {
+      "en": "A Z-shaped profile with optional side lighting strips for nighttime accent lighting.",
+      "ru": "Z-образная опора с дополнительной боковой световой лентой для декоративной подсветки."
+    },
+    "applications": {
+      "en": "Residential paths, parks, villa districts, scenic areas and landscaped industrial parks.",
+      "ru": "Дорожки жилых районов, парки, территории вилл, туристические и промышленные парки."
+    },
+    "specs": {
+      "height": {
+        "en": "3 / 3.5 / 4 m (5 m custom)",
+        "ru": "3 / 3,5 / 4 м (5 м под заказ)"
+      },
+      "power": {
+        "en": "20 / 30 / 40 W",
+        "ru": "20 / 30 / 40 Вт"
+      },
+      "cct": "6000 K",
+      "runtime": {
+        "en": "8–12 h nightly",
+        "ru": "8–12 ч за ночь"
+      },
+      "autonomy": {
+        "en": "2–3 rainy days",
+        "ru": "2–3 пасмурных дня"
+      },
+      "protection": "IP65",
+      "solarPanel": {
+        "en": "Monocrystalline · 6 V · 30–50 W",
+        "ru": "Монокристаллическая · 6 В · 30–50 Вт"
+      },
+      "battery": {
+        "en": "LiFePO4 · 3.2 V · 20 / 30 Ah",
+        "ru": "LiFePO4 · 3,2 В · 20 / 30 А·ч"
+      }
+    },
+    "page": 13
   },
   {
     "id": "retro",
@@ -109,12 +398,46 @@
       "en": "Retro square-head solar garden light",
       "ru": "Садовый солнечный фонарь с ретро-плафоном"
     },
-    "spec": {
-      "en": "3–4 m · 15–30 W LED · integrated panel",
-      "ru": "3–4 м · LED 15–30 Вт · встроенная панель"
-    },
     "image": "/images/company-profile/model-14.webp",
-    "slug": null
+    "slug": "retro-square",
+    "category": "garden",
+    "description": {
+      "en": "A square vintage-style die-cast aluminum head with a solar panel integrated on top.",
+      "ru": "Квадратный плафон в стиле ретро из литого алюминия со встроенной верхней солнечной панелью."
+    },
+    "applications": {
+      "en": "Residential gardens, villa paths, parks, scenic areas and landscaped rural roads.",
+      "ru": "Жилые дворы, дорожки у вилл, парки, туристические зоны и благоустроенные сельские дороги."
+    },
+    "specs": {
+      "height": {
+        "en": "3 / 3.5 / 4 m",
+        "ru": "3 / 3,5 / 4 м"
+      },
+      "power": {
+        "en": "15 / 20 / 30 W",
+        "ru": "15 / 20 / 30 Вт"
+      },
+      "cct": "6500 K",
+      "runtime": {
+        "en": "8–10 h nightly",
+        "ru": "8–10 ч за ночь"
+      },
+      "autonomy": {
+        "en": "2–3 rainy days",
+        "ru": "2–3 пасмурных дня"
+      },
+      "protection": "IP65",
+      "solarPanel": {
+        "en": "Monocrystalline · 6 V · 30–50 W, integrated on top",
+        "ru": "Монокристаллическая · 6 В · 30–50 Вт, встроена сверху"
+      },
+      "battery": {
+        "en": "LiFePO4 · 3.2 V · 15 / 20 Ah",
+        "ru": "LiFePO4 · 3,2 В · 15 / 20 А·ч"
+      }
+    },
+    "page": 14
   },
   {
     "id": "high-mast",
@@ -122,11 +445,44 @@
       "en": "High-mast plaza light",
       "ru": "Высокомачтовый фонарь для площадей"
     },
-    "spec": {
-      "en": "15–30 m · 6–16 lights · mains power",
-      "ru": "15–30 м · 6–16 светильников · питание от сети"
-    },
     "image": "/images/company-profile/model-15.webp",
-    "slug": null
+    "slug": "high-mast",
+    "category": "project",
+    "description": {
+      "en": "A multi-section galvanized mast for large sites, with up to 16 luminaires and mains power.",
+      "ru": "Многосекционная оцинкованная мачта для больших территорий, до 16 светильников с питанием от сети."
+    },
+    "applications": {
+      "en": "Plazas, car parks, stadiums, airports, ports and industrial roads.",
+      "ru": "Площади, парковки, стадионы, аэропорты, порты и дороги промышленных зон."
+    },
+    "specs": {
+      "height": {
+        "en": "15 / 18 / 20 / 25 / 30 m",
+        "ru": "15 / 18 / 20 / 25 / 30 м"
+      },
+      "fixtures": {
+        "en": "6 / 8 / 12 / 16 lights",
+        "ru": "6 / 8 / 12 / 16 светильников"
+      },
+      "power": {
+        "en": "100–300 W per light",
+        "ru": "100–300 Вт на светильник"
+      },
+      "totalPower": {
+        "en": "600–4,800 W",
+        "ru": "600–4 800 Вт"
+      },
+      "supply": {
+        "en": "Mains power, timer switch",
+        "ru": "Питание от сети, выключатель с таймером"
+      },
+      "construction": {
+        "en": "Hot-dip galvanized Q235 steel with white powder coating",
+        "ru": "Сталь Q235, горячее цинкование и белое порошковое покрытие"
+      },
+      "protection": "IP65 · WF2"
+    },
+    "page": 15
   }
 ]

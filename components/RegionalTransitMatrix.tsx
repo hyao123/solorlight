@@ -1,5 +1,6 @@
 'use client'
 
+import contactDefaults from '@/content/settings.json'
 import React from 'react'
 
 interface RegionalTransitProps {
@@ -9,7 +10,7 @@ interface RegionalTransitProps {
 
 export function RegionalTransitMatrix({ locale, whatsappNumber }: RegionalTransitProps) {
   const isRu = locale === 'ru'
-  const cleanPhone = whatsappNumber?.replace(/\D/g, '') || '8615866126888'
+  const cleanPhone = whatsappNumber?.replace(/\D/g, '') || contactDefaults.whatsappNumber.replace(/\D/g, '')
 
   const routes = isRu
     ? [

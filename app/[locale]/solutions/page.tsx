@@ -287,7 +287,7 @@ export default async function SolutionsPage({ params }: { params: Promise<{ loca
 
                     <div className="mt-8 flex flex-wrap gap-3">
                       <Link
-                        href={`/${locale}/products?series=${s.slug.current}`}
+                        href={`/${locale}/products/more?series=${s.slug.current}`}
                         className="rounded-xl bg-yellow-400 px-5 py-2.5 text-sm font-semibold text-slate-900 hover:bg-yellow-300 transition"
                       >
                         {en ? `View all ${s.name.en} products →` : `Все продукты серии ${s.name.ru} →`}

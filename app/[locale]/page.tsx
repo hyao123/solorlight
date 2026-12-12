@@ -1,8 +1,7 @@
 import Link from 'next/link'
 import dynamic from 'next/dynamic'
 import { getTranslations } from 'next-intl/server'
-import { getProducts, getSiteSettings, getProjectCases } from '@/lib/queries'
-import { ProductGrid } from '@/components/ProductGrid'
+import { getSiteSettings, getProjectCases } from '@/lib/queries'
 import { CaseGallery } from '@/components/CaseGallery'
 import type { Metadata } from 'next'
 import { CompanyProfileEntry } from '@/components/CompanyProfileRange'
@@ -34,13 +33,11 @@ export async function generateStaticParams() {
 
 export default async function HomePage({ params }: { params: Promise<{ locale: 'en' | 'ru' }> }) {
   const { locale } = await params
-  const [products, settings, cases, t] = await Promise.all([
-    getProducts(),
+  const [settings, cases, t] = await Promise.all([
     getSiteSettings(),
     getProjectCases(),
     getTranslations({ locale, namespace: 'home' }),
   ])
-  const hotProducts = products.filter((p) => p.isHotProduct).slice(0, 6)
 
   const stats = [
     { value: t('stats.projects'), sub: t('stats.projectsSub') },
@@ -140,24 +137,6 @@ export default async function HomePage({ params }: { params: Promise<{ locale: '
           </div>
         </div>
       </section>
-
-      {/* Hot Products */}
-      {hotProducts.length > 0 && (
-        <section className="bg-slate-900 py-20">
-          <div className="mx-auto max-w-7xl px-4 sm:px-6">
-            <h2 className="mb-10 text-3xl font-bold text-slate-50">{t('popularTitle')}</h2>
-            <ProductGrid products={hotProducts} locale={locale} />
-            <div className="mt-10 text-center">
-              <Link
-                href={`/${locale}/products`}
-                className="rounded-full bg-yellow-400 px-8 py-3 text-sm font-semibold text-slate-900 hover:bg-yellow-300 transition"
-              >
-                {t('viewAll')}
-              </Link>
-            </div>
-          </div>
-        </section>
-      )}
 
       {/* Interactive Sizing Calculator */}
       <section className="bg-slate-950 py-20 border-t border-slate-800">

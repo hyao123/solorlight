@@ -1,3 +1,4 @@
+import contactDefaults from '../content/settings.json'
 import React from 'react'
 
 type JsonLdValue =
@@ -85,9 +86,9 @@ export function OrganizationJsonLd({
     contactPoint: [
       {
         '@type': 'ContactPoint',
-        telephone: contactPhone || '+86 158 6612 6888',
+        telephone: contactPhone || contactDefaults.whatsappNumber,
         contactType: 'sales',
-        email: email || '15866126888@163.com',
+        email: email || contactDefaults.email,
         availableLanguage: ['English', 'Russian', 'Chinese'],
       },
     ],

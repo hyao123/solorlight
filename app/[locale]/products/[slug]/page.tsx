@@ -12,29 +12,39 @@ import { ProductActionButtons } from '@/components/ProductActionButtons'
 import { ProductJsonLd, BreadcrumbJsonLd } from '@/components/StructuredData'
 import { JzProductNotes } from '@/components/JzCatalogue'
 import { productHighlights, runtimeGuidance, sharedImageNote } from '@/lib/product-guidance'
+import { featuredProducts } from '@/lib/featured-products'
+import { FeaturedProductDetail } from '@/components/FeaturedProductDetail'
 
 interface Params { locale: 'en' | 'ru'; slug: string }
 
 export async function generateMetadata({ params }: { params: Promise<Params> }): Promise<Metadata> {
   const { locale, slug } = await params
-  const product = await getProduct(slug)
-  if (!product) return {}
+  const featured = featuredProducts.find((item) => item.slug === slug)
+  const product = featured ? null : await getProduct(slug)
+  const title = featured?.name[locale] ?? (product?.seoTitle[locale] || product?.name[locale])
+  if (!title) return {}
+
   return {
-    title: product.seoTitle[locale] || product.name[locale],
-    description: product.seoDescription[locale],
+    title,
+    description: featured?.description[locale] ?? product?.seoDescription[locale],
     alternates: { canonical: `/${locale}/products/${slug}`, languages: { en: `/en/products/${slug}`, ru: `/ru/products/${slug}` } },
   }
 }
 
 export async function generateStaticParams() {
   const products = await getProducts()
-  return ['en', 'ru'].flatMap((locale) =>
-    products.map((p) => ({ locale, slug: p.slug.current }))
-  )
+  const slugs = [...featuredProducts.map((item) => item.slug), ...products.map((product) => product.slug.current)]
+  return ['en', 'ru'].flatMap((locale) => slugs.map((slug) => ({ locale, slug })))
 }
 
 export default async function ProductDetailPage({ params }: { params: Promise<Params> }) {
   const { locale, slug } = await params
+  const featured = featuredProducts.find((item) => item.slug === slug)
+  if (featured) {
+    const settings = await getSiteSettings()
+    return <FeaturedProductDetail product={featured} locale={locale} settings={settings} />
+  }
+
   const [product, settings, allProducts, t] = await Promise.all([
     getProduct(slug),
     getSiteSettings(),
@@ -83,7 +93,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<Pa
       <BreadcrumbJsonLd
         items={[
           { name: t('home'), url: `${siteUrl}/${locale}` },
-          { name: t('breadcrumb'), url: `${siteUrl}/${locale}/products` },
+          { name: t('breadcrumb'), url: `${siteUrl}/${locale}/products/more` },
           { name, url: currentUrl },
         ]}
       />
@@ -94,7 +104,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<Pa
           <nav className="flex items-center gap-2 text-sm text-slate-400">
             <Link href={`/${locale}`} className="hover:text-yellow-400 transition">{t('home')}</Link>
             <span>/</span>
-            <Link href={`/${locale}/products`} className="hover:text-yellow-400 transition">{t('breadcrumb')}</Link>
+            <Link href={`/${locale}/products/more`} className="hover:text-yellow-400 transition">{t('breadcrumb')}</Link>
             <span>/</span>
             <span className="text-slate-200 font-medium">{name}</span>
           </nav>
@@ -120,6 +130,11 @@ export default async function ProductDetailPage({ params }: { params: Promise<Pa
               </span>
             )}
             <h1 className="text-3xl font-bold text-slate-100">{name}</h1>
+            {product.catalogue === 'jz-split' && (
+              <p className="mt-2 text-sm font-semibold text-yellow-300">
+                {locale === 'en' ? 'Previous catalogue configuration' : 'Конфигурация из предыдущего каталога'}
+              </p>
+            )}
             {product.model && <p className="mt-3 font-mono text-lg tracking-wider text-yellow-400">{product.model}</p>}
             <p className="mt-2 text-slate-400 leading-relaxed">{product.seoDescription[locale]}</p>
 

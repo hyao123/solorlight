@@ -14,6 +14,7 @@ export function JzCatalogueEntry({ locale }: { locale: Locale }) {
       <div>
         <p className="font-mono text-xs tracking-[0.18em] text-yellow-400">JZ / 6–8 m / 60 W</p>
         <h2 className="mt-3 text-2xl font-bold text-slate-50">{catalogue.title[locale]}</h2>
+        <p className="mt-2 text-sm font-medium text-yellow-300">{en ? 'Previous catalogue configurations' : 'Конфигурации из предыдущего каталога'}</p>
         <p className="mt-2 max-w-2xl text-sm leading-6 text-slate-300">{en ? 'Conch arm, A-arm, meander-pattern pole, clamp and wall mount. Compare installation styles, specifications and site suitability in one catalogue.' : 'Дуговой и А-образный кронштейны, опора с орнаментом, хомутовое и настенное крепления. Сравните монтаж, характеристики и условия применения.'}</p>
       </div>
       <div className="flex flex-wrap gap-3 lg:flex-col">
@@ -43,6 +44,9 @@ export function JzProductNotes({ product, locale }: { product: Product; locale: 
       <div className="rounded-xl border border-amber-400/30 bg-amber-400/5 p-5">
         <h2 className="font-semibold text-amber-200">{en ? 'Runtime & regional selection' : 'Автономность и местные условия'}</h2>
         <p className="mt-2 text-sm leading-6 text-slate-300">{catalogue.runtimeNote[locale]}</p>
+        <Link href={`/${locale}/products`} className="mt-3 inline-block text-sm font-semibold text-yellow-300 underline underline-offset-4">
+          {en ? 'Compare current catalogue configurations →' : 'Сравнить комплектации из нового каталога →'}
+        </Link>
       </div>
       <div className="flex flex-wrap gap-3">
         <Link href={`/${locale}/catalogue/jz-split#regions`} className={buttonClass}>{en ? 'Regional selection guide' : 'Подбор по условиям региона'}</Link>
@@ -59,8 +63,8 @@ export function JzCatalogueContent({ locale, whatsappNumber }: { locale: Locale;
     <>
       <header className="border-b border-slate-800 bg-slate-900/70">
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16">
-          <Link href={`/${locale}/products`} className="text-sm text-slate-300 underline underline-offset-4 hover:text-yellow-300">← {en ? 'All solar street lights' : 'Все солнечные фонари'}</Link>
-          <p className="mt-10 font-mono text-xs tracking-[0.2em] text-yellow-400">JIAZUN / JZ SERIES / 6–8 m</p>
+          <Link href={`/${locale}/products/more`} className="text-sm text-slate-300 underline underline-offset-4 hover:text-yellow-300">← {en ? 'More products' : 'Другие товары'}</Link>
+          <p className="mt-10 font-mono text-xs tracking-[0.2em] text-yellow-400">JIAZUN / {en ? 'PREVIOUS JZ CATALOGUE' : 'ПРЕДЫДУЩИЙ КАТАЛОГ JZ'}</p>
           <h1 className="mt-4 max-w-4xl text-4xl font-bold leading-tight tracking-tight text-slate-50 sm:text-5xl">{catalogue.title[locale]}</h1>
           <p className="mt-5 max-w-2xl text-lg leading-8 text-slate-300">{catalogue.subtitle[locale]}</p>
           <div className="mt-8 flex flex-wrap items-center gap-3">

@@ -32,7 +32,7 @@ with sync_playwright() as playwright:
 
     assert_page(
         page,
-        "/en/products",
+        "/en/products/more",
         [
             "Classic Split Solar Street Light 8m / 60W",
             "Classic Split Solar Street Light 6m / 60W",
@@ -79,7 +79,7 @@ with sync_playwright() as playwright:
 
     assert_page(
         page,
-        "/ru/products",
+        "/ru/products/more",
         ["Варианты опор и дизайна", "Запросить подходящую комплектацию"],
         "products-ru-mobile.png",
         width=390,

@@ -13,6 +13,14 @@ const config: NextConfig = {
     deviceSizes: [640, 828, 1080],
     imageSizes: [80, 256, 384, 520],
   },
+  async redirects() {
+    return [{
+      source: '/:locale(en|ru)/products',
+      has: [{ type: 'query', key: 'series' }],
+      destination: '/:locale/products/more',
+      permanent: true,
+    }]
+  },
   async headers() {
     return [
       {

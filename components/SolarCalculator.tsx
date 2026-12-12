@@ -259,7 +259,7 @@ export function SolarCalculator({ locale, whatsappNumber, onOpenQuoteModal }: So
             <div className="rounded-xl bg-slate-900 border border-slate-800 px-4 py-3 flex items-center justify-between text-xs text-slate-400 mb-6">
               <span>{scenarioName}</span>
               <Link
-                href={`/${locale}/products?series=${cfg.seriesSlug}`}
+                href={`/${locale}/products/more?series=${cfg.seriesSlug}`}
                 className="font-semibold text-yellow-400 hover:underline"
               >
                 {t('viewProduct')}
